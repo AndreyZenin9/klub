@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Клуб контент-заводов</title>
+<meta name="description" content="Собираем контент-заводы из ИИ-агентов и зарабатываем на них. Живые встречи дважды в неделю, готовые агенты, практикумы. Тест — две недели за 9 900 ₽.">
+<meta property="og:title" content="Клуб контент-заводов">
+<meta property="og:description" content="Собираем контент-заводы из ИИ-агентов и зарабатываем на них. Тест — две недели за 9 900 ₽, не подойдёт — верну деньги.">
+<meta name="theme-color" content="#0f1115">
+<style>
+:root{
+  --bg:#f6f5f2; --card:#ffffff; --ink:#17181c; --muted:#5d6068; --line:#e6e3dc;
+  --accent:#2f6df6; --accent-ink:#ffffff; --soft:#eef3ff; --num:#2f6df6;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0f1115; --card:#181b21; --ink:#eceef2; --muted:#9a9fab; --line:#262a33;
+    --accent:#4d84ff; --accent-ink:#ffffff; --soft:#1a2338; --num:#6f9bff;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font:18px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  padding-bottom:96px;
+}
+.wrap{max-width:640px; margin:0 auto; padding:0 16px}
+header{padding:36px 0 8px}
+.kicker{font-size:14px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:0 0 10px}
+h1{font-size:34px; line-height:1.12; margin:0 0 14px; letter-spacing:-.01em}
+.lead{font-size:20px; margin:0 0 6px}
+.lead b{font-weight:700}
+
+/* видео */
+.video{margin:22px 0 8px; border-radius:16px; overflow:hidden; background:#000; aspect-ratio:16/9; position:relative}
+.video iframe,.video button{position:absolute; inset:0; width:100%; height:100%; border:0}
+.video button{cursor:pointer; padding:0; background:#000 center/cover no-repeat}
+.video button::after{
+  content:""; position:absolute; left:50%; top:50%; width:72px; height:72px; margin:-36px 0 0 -36px;
+  border-radius:50%; background:rgba(0,0,0,.6) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M8 5v14l11-7z'/%3E%3C/svg%3E") 55% 50%/34px no-repeat;
+}
+.video[hidden]{display:none}
+
+/* суть */
+.what{background:var(--soft); border-radius:16px; padding:18px 18px; margin:18px 0 6px}
+.what h2{font-size:18px; margin:0 0 6px}
+.what p{margin:0}
+
+/* оглавление */
+nav.toc{margin:22px 0 4px; display:flex; gap:8px; overflow-x:auto; padding-bottom:6px; scrollbar-width:none}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto; text-decoration:none; color:var(--ink); background:var(--card); border:1px solid var(--line);
+  border-radius:999px; padding:8px 14px; font-size:15px; white-space:nowrap}
+
+/* разделы */
+section{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px 18px; margin:14px 0; scroll-margin-top:12px}
+section h2{display:flex; gap:12px; align-items:baseline; font-size:22px; line-height:1.25; margin:0 0 12px}
+section h2 .n{color:var(--num); font-variant-numeric:tabular-nums; font-size:18px; flex:0 0 auto}
+section h3{font-size:18px; margin:18px 0 6px}
+section h3:first-of-type{margin-top:4px}
+p{margin:0 0 10px}
+ul,ol{margin:0 0 10px; padding-left:22px}
+li{margin:0 0 6px}
+li::marker{color:var(--muted)}
+.muted{color:var(--muted)}
+
+/* сроки */
+.steps{list-style:none; padding:0; margin:0}
+.steps li{display:grid; grid-template-columns:96px 1fr; gap:12px; padding:12px 0; border-top:1px solid var(--line); margin:0}
+.steps li:first-child{border-top:0; padding-top:2px}
+.steps b{color:var(--num)}
+
+/* встречи */
+.meet{display:grid; gap:10px; margin:6px 0 12px}
+.meet div{border:1px solid var(--line); border-radius:12px; padding:12px 14px}
+.meet b{display:block; font-size:16px}
+.meet span{color:var(--muted); font-size:15px}
+
+/* цена */
+.price{border:2px solid var(--accent)}
+.tiers{display:grid; gap:10px; margin:4px 0 12px}
+.tier{border-radius:12px; padding:14px; background:var(--soft)}
+.tier .sum{font-size:26px; font-weight:750; line-height:1.15; display:block}
+.tier .t{font-size:15px; color:var(--muted)}
+
+.cta-final{text-align:center; padding:26px 4px 8px}
+.cta-final p{font-size:20px; font-weight:650; margin:0 0 16px}
+.btn{display:inline-block; text-decoration:none; background:var(--accent); color:var(--accent-ink); font-weight:650;
+  padding:15px 24px; border-radius:14px; font-size:18px}
+
+/* кнопка снизу */
+.bar{position:fixed; left:0; right:0; bottom:0; padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  background:linear-gradient(to top, var(--bg) 70%, transparent)}
+.bar .btn{display:block; max-width:608px; margin:0 auto; text-align:center; box-shadow:0 6px 20px rgba(0,0,0,.18)}
+
+footer{color:var(--muted); font-size:14px; text-align:center; padding:18px 0 8px}
+
+@media (min-width:600px){
+  h1{font-size:42px}
+  .meet,.tiers{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<header>
+  <p class="kicker">Андрей Зенин · клуб на год</p>
+  <h1>Клуб контент-заводов</h1>
+  <p class="lead">Цель клуба одна: <b>собирать контент-заводы и зарабатывать на них.</b></p>
+</header>
+
+<!-- Видео: вставьте ссылку YouTube в data-youtube -->
+<div class="video" id="video" data-youtube="" hidden></div>
+
+<div class="what">
+  <h2>Что такое контент-завод</h2>
+  <p>Это система из ИИ-агентов. Агенты сами делают контент. Контент приводит покупателей и продаёт.</p>
+</div>
+
+<nav class="toc" aria-label="Разделы">
+  <a href="#money">Заработок</a>
+  <a href="#inside">Что входит</a>
+  <a href="#join">Цена и вход</a>
+  <a href="#plan">По срокам</a>
+  <a href="#tasks">Задачи</a>
+  <a href="#why">Почему год</a>
+</nav>
+
+<section id="money">
+  <h2><span class="n">1</span>Как на этом зарабатывают</h2>
+  <p>Способов два.</p>
+  <h3>Для себя</h3>
+  <p class="muted">Завод приводит покупателей на ваш продукт.</p>
+  <ol>
+    <li>Продажа своего продукта через завод.</li>
+    <li>Свои медиа.</li>
+    <li>Партнёрство с бизнесом за процент.</li>
+  </ol>
+  <h3>Для других</h3>
+  <p class="muted">Вы собираете заводы компаниям. Они платят за запуск и обслуживание.</p>
+  <ol start="4">
+    <li>Ролики для бизнеса.</li>
+    <li>Полное производство контента.</li>
+    <li>Отдельные агенты.</li>
+    <li>Автоматизация процессов.</li>
+    <li>Контент-завод под ключ и своё агентство.</li>
+  </ol>
+</section>
+
+<section id="fast">
+  <h2><span class="n">2</span>Как быстро вы начнёте зарабатывать, если своего продукта нет</h2>
+  <ul>
+    <li>Проходите первый практикум в клубе. Это 7–10 дней.</li>
+    <li>После него уже можете выполнять первые заказы.</li>
+    <li>Первые заказы: от $500.</li>
+  </ul>
+</section>
+
+<section id="inside">
+  <h2><span class="n">3</span>Что входит в клуб</h2>
+
+  <h3>1. Живые встречи со мной</h3>
+  <p>Две каждую неделю, весь год.</p>
+  <div class="meet">
+    <div><b>Понедельник, 19:00–20:00</b><span>Показываю свой бизнес изнутри: что собрал, что продал, что не сработало.</span></div>
+    <div><b>Пятница, 19:00–20:00</b><span>Разбираю ваши задачи. Приносите вопрос, разбираем вместе.</span></div>
+  </div>
+  <ul>
+    <li>Приходить можно сколько угодно раз.</li>
+    <li>Задавать вопросы можно каждую неделю.</li>
+    <li>После каждой встречи присылаю запись и конспект.</li>
+  </ul>
+
+  <h3>2. Готовые агенты, промпты и навыки</h3>
+  <ul>
+    <li>Агент — это программа, которая сама делает одну работу: пишет сценарий, озвучивает, монтирует, публикует.</li>
+    <li>К каждому есть объяснение, как запустить и как пользоваться.</li>
+  </ul>
+
+  <h3>3. Готовые способы заработка</h3>
+  <ul>
+    <li>Что продавать, кому и за сколько.</li>
+    <li>К каждому приложены материалы: презентация для клиента, коммерческое предложение, расчёт, сценарий переговоров.</li>
+  </ul>
+
+  <h3>4. Практикумы по запуску</h3>
+  <ul>
+    <li>Это не курс.</li>
+    <li>Каждый практикум даёт готовую работающую часть завода: короткие видео, длинные видео, свои ИИ-агенты, автопубликация, коммерческие аккаунты, завод целиком.</li>
+  </ul>
+</section>
+
+<section id="join" class="price">
+  <h2><span class="n">4</span>Как вступить</h2>
+  <div class="tiers">
+    <div class="tier"><span class="sum">9 900 ₽</span><span class="t">Тест на две недели. Сами увидите, есть ли здесь ценность для вас.</span></div>
+    <div class="tier"><span class="sum">+40 000 ₽</span><span class="t">Подошло — доплачиваете и остаётесь на год.</span></div>
+  </div>
+  <p><b>Не подошло — возвращаю 9 900 ₽.</b></p>
+</section>
+
+<section id="plan">
+  <h2><span class="n">5</span>Что в каком порядке</h2>
+  <ul class="steps">
+    <li><b>7–10 дней</b><span>Собираете первую часть завода, короткие видео. Выходят первые ролики.</span></li>
+    <li><b>30 дней</b><span>Добавляете длинные видео и автоматическую публикацию.</span></li>
+    <li><b>90 дней</b><span>Продаёте уже сами технологии, агентов и заводы.</span></li>
+    <li><b>Год</b><span>У вас свой готовый бизнес.</span></li>
+  </ul>
+</section>
+
+<section id="tasks">
+  <h2><span class="n">6</span>Для каких задач собирают заводы</h2>
+  <ol>
+    <li>Продажа дорогих услуг. Это основная задача.</li>
+    <li>Личный бренд.</li>
+    <li>Тематический медиабизнес: реклама и интеграции.</li>
+    <li>Товарный бизнес.</li>
+    <li>IT-продукты: приложения и сервисы.</li>
+  </ol>
+</section>
+
+<section id="important">
+  <h2><span class="n">7</span>Важное</h2>
+  <ul>
+    <li>Завод вы собираете сами. Я даю готовые части, объясняю и помогаю собрать.</li>
+    <li>Клуб идёт год и пополняется. Новое я сначала проверяю в своём бизнесе, потом выкладываю в клуб.</li>
+  </ul>
+</section>
+
+<section id="why">
+  <h2><span class="n">8</span>Почему на год</h2>
+  <ul>
+    <li>Результаты приходят со временем.</li>
+    <li>Этой темой вы всё равно будете заниматься.</li>
+    <li>Вам нужна среда: видеть, как делают другие, обмениваться заказами, находить партнёров.</li>
+    <li>Заходить на меньший срок смысла нет.</li>
+  </ul>
+</section>
+
+<section id="now">
+  <h2><span class="n">9</span>Почему сейчас</h2>
+  <ol>
+    <li>Больше моего внимания, пока клуб только формируется.</li>
+    <li>Вы влияете на программу: будущие практикумы я делаю под ваши запросы.</li>
+    <li>Дополнительное время: начинаете уже в декабре, год участия от этого не сокращается.</li>
+    <li>Безопасный вход: сначала тест, потом решение.</li>
+  </ol>
+</section>
+
+<div class="cta-final">
+  <p>Начать можно с теста. Не подойдёт — верну деньги.</p>
+  <a class="btn" href="https://t.me/andeyzenin">Написать мне в Telegram</a>
+</div>
+
+<footer>Андрей Зенин</footer>
+
+</div>
+
+<div class="bar"><a class="btn" href="https://t.me/andeyzenin">Попробовать за 9 900 ₽</a></div>
+
+<script>
+(function(){
+  var box=document.getElementById('video'), url=box.getAttribute('data-youtube');
+  if(!url) return;
+  var m=url.match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/); if(!m) return;
+  var id=m[1], b=document.createElement('button');
+  b.setAttribute('aria-label','Смотреть видео');
+  b.style.backgroundImage='url(https://i.ytimg.com/vi/'+id+'/hqdefault.jpg)';
+  b.onclick=function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0';
+    f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
+    box.replaceChild(f,b);
+  };
+  box.appendChild(b); box.hidden=false;
+})();
+</script>
+</body>
+</html>
