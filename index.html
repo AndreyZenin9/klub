@@ -6,161 +6,155 @@
 <title>Клуб контент-заводов</title>
 <meta name="description" content="Собираем контент-заводы из ИИ-агентов и зарабатываем на них. Тест — две недели за 9 900 ₽, не подойдёт — верну деньги.">
 <meta property="og:title" content="Клуб контент-заводов">
-<meta property="og:description" content="Собираем контент-заводы из ИИ-агентов и зарабатываем на них. Тест — две недели за 9 900 ₽, не подойдёт — верну деньги.">
+<meta property="og:description" content="Цель клуба одна: собирать контент-заводы и зарабатывать на них. Тест — две недели за 9 900 ₽.">
 <meta property="og:image" content="https://i.ytimg.com/vi/alFmfOmX-Uc/maxresdefault.jpg">
-<meta name="theme-color" content="#0d0f14">
+<meta name="theme-color" content="#ffffff">
 <style>
 :root{
-  --bg:#ffffff; --alt:#f4f5f7; --ink:#111318; --muted:#5f6470; --line:#e4e6ea;
-  --dark:#0d0f14; --dark2:#171a22; --on-dark:#f2f3f5; --on-dark-muted:#a2a7b3;
-  --accent:#3b6cff; --accent2:#7c5cff; --ok:#17a865;
+  --ink:#1d1d1f; --muted:#6e6e73; --gray:#f5f5f7; --line:#d2d2d7; --blue:#0071e3; --link:#0066cc;
+  --on-black:#f5f5f7; --on-black-muted:#86868b;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
-body{margin:0; background:var(--bg); color:var(--ink);
-  font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-.c{max-width:1120px; margin:0 auto; padding:0 20px}
-section{padding:64px 0}
-.alt{background:var(--alt)}
-.dark{background:var(--dark); color:var(--on-dark)}
-.dark .muted{color:var(--on-dark-muted)}
+body{margin:0; background:#fff; color:var(--ink);
+  font:17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;
+  letter-spacing:-.022em; -webkit-font-smoothing:antialiased}
+.c{max-width:980px; margin:0 auto; padding:0 22px}
+section{padding:80px 0}
+.gray{background:var(--gray)}
+.black{background:#000; color:var(--on-black)}
 .muted{color:var(--muted)}
-h1,h2,h3{margin:0; letter-spacing:-.02em}
-h2{font-size:32px; line-height:1.12; margin-bottom:28px}
-.sub{font-size:18px; margin:-16px 0 28px; max-width:640px}
-.tag{display:inline-block; font-size:13px; font-weight:650; letter-spacing:.08em; text-transform:uppercase;
-  color:var(--accent); margin-bottom:12px}
-.dark .tag{color:#8aa6ff}
-.btn{display:inline-block; text-decoration:none; background:var(--accent); color:#fff; font-weight:700;
-  padding:16px 26px; border-radius:14px; font-size:17px; text-align:center}
-.btn:hover{filter:brightness(1.08)}
-.grid{display:grid; gap:14px}
-.card{background:var(--bg); border:1px solid var(--line); border-radius:20px; padding:22px}
-.alt .card{border-color:transparent}
-.dark .card{background:var(--dark2); border-color:#242936}
-.card h3{font-size:20px; line-height:1.25; margin-bottom:8px}
-.card p{margin:0}
-.num{display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; border-radius:10px;
-  background:linear-gradient(135deg,var(--accent),var(--accent2)); color:#fff; font-weight:750; font-size:16px; margin-bottom:14px}
-ul.clean{list-style:none; padding:0; margin:0}
-ul.clean li{position:relative; padding-left:22px; margin:8px 0}
-ul.clean li::before{content:""; position:absolute; left:2px; top:.62em; width:8px; height:8px; border-radius:50%; background:var(--accent)}
+.center{text-align:center}
+h1,h2,h3,p{margin:0}
+.eyebrow{font-size:17px; font-weight:600; color:var(--muted); margin-bottom:8px}
+h2{font-size:40px; line-height:1.1; font-weight:700; letter-spacing:-.03em}
+.lede{font-size:21px; line-height:1.38; color:var(--muted); margin-top:14px; font-weight:500}
+.lede b{color:var(--ink); font-weight:600}
 
-/* hero */
-.hero{background:var(--dark); color:var(--on-dark); padding:44px 0 56px; overflow:hidden; position:relative}
-.hero::before{content:""; position:absolute; inset:-40% -20% auto auto; width:700px; height:700px;
-  background:radial-gradient(closest-side,rgba(59,108,255,.35),transparent); pointer-events:none}
-.hero .c{position:relative; display:grid; gap:28px}
-.hero .kick{font-size:14px; color:var(--on-dark-muted); margin:0 0 14px}
-.hero h1{font-size:42px; line-height:1.04; margin-bottom:16px}
-.hero .lead{font-size:20px; margin:0 0 26px; color:#d9dce3}
-.hero .lead b{color:#fff}
-.offer{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 24px}
-.offer span{font-size:14px; padding:7px 12px; border-radius:999px; background:#1c2030; color:#cfd4df}
-.hero .btn{width:100%}
-.video{border-radius:18px; overflow:hidden; background:#000; aspect-ratio:16/9; position:relative; box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.pill{display:inline-block; background:var(--blue); color:#fff; text-decoration:none; font-size:17px;
+  padding:12px 24px; border-radius:980px; white-space:nowrap}
+.pill:hover{background:#0077ed}
+.more{color:var(--link); text-decoration:none; font-size:17px; white-space:nowrap}
+.more::after{content:" ›"}
+.more:hover{text-decoration:underline}
+.ctas{display:flex; gap:24px; align-items:center; justify-content:center; flex-wrap:wrap; margin-top:26px}
+
+/* верхняя панель */
+.nav{position:sticky; top:0; z-index:10; background:rgba(255,255,255,.8);
+  -webkit-backdrop-filter:saturate(180%) blur(20px); backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid rgba(0,0,0,.08)}
+.nav .c{display:flex; align-items:center; justify-content:space-between; height:52px}
+.nav b{font-size:19px; font-weight:600; letter-spacing:-.02em}
+.nav .pill{font-size:12px; padding:5px 12px}
+
+/* первый экран */
+.hero{padding:56px 0 0; text-align:center}
+.hero h1{font-size:48px; line-height:1.05; font-weight:700; letter-spacing:-.035em}
+.hero .lede{max-width:640px; margin-left:auto; margin-right:auto}
+.video{margin:44px auto 0; border-radius:22px; overflow:hidden; background:#000; aspect-ratio:16/9; position:relative; scroll-margin-top:70px}
 .video img,.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0; object-fit:cover}
 .video button{position:absolute; inset:0; width:100%; height:100%; border:0; padding:0; background:transparent; cursor:pointer}
-.video button span{position:absolute; left:50%; top:50%; width:76px; height:76px; margin:-38px 0 0 -38px; border-radius:50%;
-  background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M8 5v14l11-7z'/%3E%3C/svg%3E") 56% 50%/34px no-repeat;
-  box-shadow:0 8px 30px rgba(59,108,255,.6)}
+.video button span{position:absolute; left:50%; top:50%; width:68px; height:68px; margin:-34px 0 0 -34px; border-radius:50%;
+  background:rgba(255,255,255,.88) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%231d1d1f' d='M8 5v14l11-7z'/%3E%3C/svg%3E") 56% 50%/30px no-repeat}
 
-/* что такое завод */
-.flow{display:grid; gap:10px; counter-reset:f}
-.flow div{background:var(--alt); border-radius:16px; padding:18px 20px; font-size:19px; font-weight:600; display:flex; gap:14px; align-items:center}
-.flow div::before{counter-increment:f; content:counter(f); flex:0 0 32px; height:32px; border-radius:50%; background:var(--ink); color:#fff;
-  display:flex; align-items:center; justify-content:center; font-size:15px}
+/* заявление */
+.flow{display:grid; gap:12px; margin-top:40px; text-align:left}
+.flow div{background:var(--gray); border-radius:18px; padding:22px 24px; font-size:21px; font-weight:600; letter-spacing:-.02em}
+.flow small{display:block; font-size:14px; color:var(--muted); font-weight:600; margin-bottom:4px; letter-spacing:0}
 
-/* заработок */
-.ways .card .k{font-size:14px; font-weight:650; color:var(--muted); text-transform:uppercase; letter-spacing:.06em}
-.ways h3{font-size:26px; margin:4px 0 6px}
-.ways ol{margin:16px 0 0; padding:0; list-style:none; display:grid; gap:8px}
-.ways ol li{background:var(--alt); border-radius:12px; padding:12px 14px; display:flex; gap:12px; font-weight:550}
-.ways ol li b{color:var(--accent); min-width:16px}
+/* плитки */
+.tiles{display:grid; gap:12px; margin-top:44px}
+.tile{background:var(--gray); border-radius:28px; padding:32px 28px}
+.gray .tile{background:#fff}
+.tile h3{font-size:28px; line-height:1.14; font-weight:700; letter-spacing:-.03em}
+.tile .lede{font-size:19px; margin-top:10px}
+.tile .n{font-size:14px; font-weight:600; color:var(--muted); margin-bottom:10px}
+.list{list-style:none; margin:22px 0 0; padding:0}
+.list li{padding:14px 0; border-top:1px solid var(--line); font-size:19px; font-weight:500; display:flex; gap:14px}
+.list li:first-child{border-top:0}
+.list li i{font-style:normal; color:var(--muted); min-width:18px}
 
-/* быстро */
-.stats .card{padding:24px}
-.big{font-size:44px; font-weight:800; line-height:1; letter-spacing:-.03em; margin-bottom:10px;
-  background:linear-gradient(135deg,#8aa6ff,#b9a6ff); -webkit-background-clip:text; background-clip:text; color:transparent}
+/* цифры */
+.stats{display:grid; gap:36px; margin-top:52px}
+.stat .v{font-size:56px; white-space:nowrap; line-height:1; font-weight:700; letter-spacing:-.04em;
+  background:linear-gradient(90deg,#2997ff,#a259ff); -webkit-background-clip:text; background-clip:text; color:transparent}
+.stat p{font-size:19px; margin-top:10px; color:var(--on-black-muted)}
 
 /* встречи */
-.days{display:grid; gap:10px; margin:14px 0}
-.day{border-radius:14px; padding:16px; background:linear-gradient(135deg,rgba(59,108,255,.1),rgba(124,92,255,.1))}
-.day b{display:block; font-size:18px}
-.day i{font-style:normal; display:block; color:var(--accent); font-weight:700; margin:2px 0 6px}
+.days{display:grid; gap:12px; margin-top:24px}
+.day{background:#fff; border-radius:18px; padding:20px}
+.day b{display:block; font-size:21px; letter-spacing:-.02em}
+.day .t{font-size:32px; font-weight:700; letter-spacing:-.03em; margin:2px 0 8px}
+.day p{color:var(--muted)}
+.dots{list-style:none; margin:20px 0 0; padding:0}
+.dots li{padding:10px 0 10px 28px; position:relative; font-size:17px}
+.dots li::before{content:"✓"; position:absolute; left:0; color:var(--blue); font-weight:700}
 
-/* таймлайн */
-.tl{list-style:none; padding:0; margin:0; display:grid; gap:0; position:relative}
-.tl li{position:relative; padding:0 0 26px 34px}
-.tl li::before{content:""; position:absolute; left:7px; top:6px; bottom:-6px; width:2px; background:var(--line)}
-.tl li:last-child::before{display:none}
-.tl li::after{content:""; position:absolute; left:0; top:4px; width:16px; height:16px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 5px rgba(59,108,255,.18)}
-.tl b{display:block; font-size:24px; letter-spacing:-.02em; margin-bottom:4px}
-
-/* задачи */
-.tasks .card{display:flex; gap:14px; align-items:flex-start; padding:18px 20px}
-.tasks .card .num{margin:0; flex:0 0 36px}
-.tasks .main{background:var(--ink); color:#fff; border-color:var(--ink)}
-.tasks .main .muted{color:#b9bdc7}
+/* сроки */
+.timeline{display:grid; margin-top:48px}
+.timeline div{padding:24px 0; border-top:1px solid var(--line)}
+.timeline b{display:block; font-size:40px; line-height:1.05; font-weight:700; letter-spacing:-.04em; margin-bottom:8px}
+.timeline p{font-size:19px; color:var(--muted)}
 
 /* цена */
-.price .grid{margin-top:8px}
-.price .card .sum{font-size:46px; font-weight:800; letter-spacing:-.03em; line-height:1; margin:6px 0 10px}
-.price .card.hl{background:linear-gradient(135deg,#2c55e6,#6a4cf0); border:0}
-.price .card.hl .muted{color:#dfe4ff}
-.guar{margin-top:14px; display:flex; gap:12px; align-items:center; background:rgba(23,168,101,.14); border:1px solid rgba(23,168,101,.4);
-  color:#b6f0d1; border-radius:16px; padding:16px 18px; font-weight:650; font-size:18px}
-.guar::before{content:"✓"; flex:0 0 30px; height:30px; border-radius:50%; background:var(--ok); color:#fff; display:flex; align-items:center; justify-content:center}
+.price .tile{text-align:center; padding:40px 28px}
+.price .sum{font-size:64px; font-weight:700; letter-spacing:-.04em; line-height:1; margin:14px 0 12px}
+.price .tile p{font-size:19px; color:var(--muted)}
+.price .tile .pill{margin-top:22px}
+.guar{margin-top:28px; font-size:24px; font-weight:600; letter-spacing:-.02em}
+.guar span{color:#1d8a3a}
 
-.final{text-align:center}
-.final h2{font-size:34px; max-width:720px; margin:0 auto 22px}
+.why .tile h3{font-size:32px}
+.why .list li{font-weight:400; display:block}
+.why .list b{font-weight:600}
 
-/* липкая кнопка (телефон) */
-.bar{position:fixed; left:0; right:0; bottom:0; z-index:5; padding:10px 16px calc(10px + env(safe-area-inset-bottom));
-  background:rgba(255,255,255,.9); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border-top:1px solid var(--line);
-  transform:translateY(110%); transition:transform .25s}
-.bar.on{transform:none}
-.bar .btn{display:block; width:100%; padding:14px}
-footer{padding:28px 0 100px; text-align:center; color:var(--muted); font-size:14px}
+footer{background:var(--gray); color:var(--muted); font-size:12px; padding:20px 0 calc(20px + env(safe-area-inset-bottom)); text-align:center}
 
-@media (min-width:760px){
-  section{padding:96px 0}
-  h2{font-size:44px}
-  .sub{font-size:20px}
-  .g2{grid-template-columns:1fr 1fr}
-  .g3{grid-template-columns:repeat(3,1fr)}
-  .g4{grid-template-columns:repeat(2,1fr)}
+/* появление при прокрутке */
+.js .rv{opacity:0; transform:translateY(28px); transition:opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1; transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1; transform:none; transition:none}}
+
+@media (min-width:734px){
+  section{padding:120px 0}
+  h2{font-size:56px}
+  .lede{font-size:24px}
+  .hero{padding-top:80px}
+  .hero h1{font-size:80px}
   .flow{grid-template-columns:repeat(3,1fr)}
+  .t2{grid-template-columns:1fr 1fr}
+  .span2{grid-column:span 2}
   .days{grid-template-columns:1fr 1fr}
-  .tl{grid-template-columns:repeat(4,1fr); gap:20px}
-  .tl li{padding:34px 0 0}
-  .tl li::before{left:16px; right:-20px; top:7px; bottom:auto; width:auto; height:2px}
-  .tl li::after{top:0}
-  .tasks .grid{grid-template-columns:repeat(2,1fr)}
-  .tasks .main{grid-column:1/-1}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .stat .v{font-size:48px}
+  .timeline{grid-template-columns:repeat(4,1fr); gap:24px}
+  .timeline b{font-size:44px}
+  .tile{padding:44px 40px}
+  .tile h3{font-size:32px}
 }
-@media (min-width:1000px){
-  .hero{padding:72px 0 88px}
-  .hero .c{grid-template-columns:1fr 1.15fr; align-items:center; gap:56px}
-  .hero h1{font-size:64px}
-  .hero .btn{width:auto}
-  .g4{grid-template-columns:repeat(4,1fr)}
-  .bar{display:none}
-  footer{padding-bottom:40px}
+@media (min-width:1068px){
+  .hero h1{font-size:96px}
+  .stat .v{font-size:60px}
 }
 </style>
+<script>document.documentElement.className='js'</script>
 </head>
 <body>
 
-<!-- 1. Первый экран -->
+<nav class="nav">
+  <div class="c">
+    <b>Клуб контент-заводов</b>
+    <a class="pill" href="https://t.me/andeyzenin">Вступить</a>
+  </div>
+</nav>
+
 <header class="hero">
   <div class="c">
-    <div>
-      <p class="kick">Андрей Зенин · клуб на год</p>
-      <h1>Клуб контент-заводов</h1>
-      <p class="lead">Цель клуба одна: <b>собирать контент-заводы и зарабатывать на них.</b></p>
-      <div class="offer"><span>Две живые встречи в неделю</span><span>Первые заказы от $500</span><span>Тест 2 недели — 9 900 ₽</span></div>
-      <a class="btn" href="https://t.me/andeyzenin">Попробовать за 9 900 ₽</a>
+    <p class="eyebrow">Андрей Зенин · клуб на год</p>
+    <h1>Клуб<br>контент-заводов</h1>
+    <p class="lede">Цель клуба одна: <b>собирать контент-заводы и зарабатывать на них.</b></p>
+    <div class="ctas">
+      <a class="pill" href="https://t.me/andeyzenin">Попробовать за 9 900 ₽</a>
+      <a class="more" href="#video">Смотреть видео</a>
     </div>
     <div class="video" id="video" data-id="alFmfOmX-Uc">
       <img src="https://i.ytimg.com/vi/alFmfOmX-Uc/maxresdefault.jpg" alt="" onerror="this.src='https://i.ytimg.com/vi/alFmfOmX-Uc/hqdefault.jpg'">
@@ -169,207 +163,203 @@ footer{padding:28px 0 100px; text-align:center; color:var(--muted); font-size:14
   </div>
 </header>
 
-<!-- 2. Что такое контент-завод -->
+<section>
+  <div class="c center">
+    <p class="eyebrow rv">Что такое контент-завод</p>
+    <h2 class="rv">Это система из ИИ-агентов.</h2>
+    <div class="flow rv">
+      <div><small>1</small>Агенты сами делают контент.</div>
+      <div><small>2</small>Контент приводит покупателей.</div>
+      <div><small>3</small>И продаёт.</div>
+    </div>
+  </div>
+</section>
+
+<section class="gray">
+  <div class="c">
+    <div class="center">
+      <p class="eyebrow rv">Заработок</p>
+      <h2 class="rv">Как на этом зарабатывают.</h2>
+      <p class="lede rv">Способов два.</p>
+    </div>
+    <div class="tiles t2">
+      <div class="tile rv">
+        <p class="n">Способ 1</p>
+        <h3>Для себя.</h3>
+        <p class="lede">Завод приводит покупателей на ваш продукт.</p>
+        <ul class="list">
+          <li><i>1</i>Продажа своего продукта через завод</li>
+          <li><i>2</i>Свои медиа</li>
+          <li><i>3</i>Партнёрство с бизнесом за процент</li>
+        </ul>
+      </div>
+      <div class="tile rv">
+        <p class="n">Способ 2</p>
+        <h3>Для других.</h3>
+        <p class="lede">Вы собираете заводы компаниям. Они платят за запуск и обслуживание.</p>
+        <ul class="list">
+          <li><i>4</i>Ролики для бизнеса</li>
+          <li><i>5</i>Полное производство контента</li>
+          <li><i>6</i>Отдельные агенты</li>
+          <li><i>7</i>Автоматизация процессов</li>
+          <li><i>8</i>Контент-завод под ключ и своё агентство</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="black">
+  <div class="c center">
+    <h2 class="rv">Как быстро вы начнёте зарабатывать, если своего продукта нет.</h2>
+    <div class="stats">
+      <div class="stat rv"><div class="v">7–10 дней</div><p>Проходите первый практикум в клубе.</p></div>
+      <div class="stat rv"><div class="v">Заказы</div><p>После него уже можете выполнять первые заказы.</p></div>
+      <div class="stat rv"><div class="v">от $500</div><p>Первые заказы.</p></div>
+    </div>
+  </div>
+</section>
+
 <section>
   <div class="c">
-    <div class="tag">Что такое контент-завод</div>
-    <h2>Это система из ИИ-агентов</h2>
-    <div class="flow">
-      <div>Агенты сами делают контент</div>
-      <div>Контент приводит покупателей</div>
-      <div>И продаёт</div>
+    <div class="center">
+      <p class="eyebrow rv">Что входит</p>
+      <h2 class="rv">Что входит в клуб.</h2>
     </div>
-  </div>
-</section>
-
-<!-- 3. Как зарабатывают -->
-<section class="alt ways" id="money">
-  <div class="c">
-    <div class="tag">Заработок</div>
-    <h2>Как на этом зарабатывают</h2>
-    <p class="sub muted">Способов два.</p>
-    <div class="grid g2">
-      <div class="card">
-        <div class="k">Способ 1</div>
-        <h3>Для себя</h3>
-        <p class="muted">Завод приводит покупателей на ваш продукт.</p>
-        <ol>
-          <li><b>1</b>Продажа своего продукта через завод</li>
-          <li><b>2</b>Свои медиа</li>
-          <li><b>3</b>Партнёрство с бизнесом за процент</li>
-        </ol>
-      </div>
-      <div class="card">
-        <div class="k">Способ 2</div>
-        <h3>Для других</h3>
-        <p class="muted">Вы собираете заводы компаниям. Они платят за запуск и обслуживание.</p>
-        <ol>
-          <li><b>4</b>Ролики для бизнеса</li>
-          <li><b>5</b>Полное производство контента</li>
-          <li><b>6</b>Отдельные агенты</li>
-          <li><b>7</b>Автоматизация процессов</li>
-          <li><b>8</b>Контент-завод под ключ и своё агентство</li>
-        </ol>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 4. Как быстро -->
-<section class="dark stats">
-  <div class="c">
-    <div class="tag">Сроки</div>
-    <h2>Как быстро вы начнёте зарабатывать, если своего продукта нет</h2>
-    <div class="grid g3">
-      <div class="card"><div class="big">7–10 дней</div><p>Проходите первый практикум в клубе.</p></div>
-      <div class="card"><div class="big">→</div><p>После него уже можете выполнять первые заказы.</p></div>
-      <div class="card"><div class="big">от $500</div><p>Первые заказы.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 5. Что входит -->
-<section id="inside">
-  <div class="c">
-    <div class="tag">Что входит</div>
-    <h2>Что входит в клуб</h2>
-    <div class="grid g2">
-      <div class="card">
-        <div class="num">1</div>
-        <h3>Живые встречи со мной</h3>
-        <p class="muted">Две каждую неделю, весь год.</p>
+    <div class="tiles t2">
+      <div class="tile span2 rv">
+        <p class="n">1</p>
+        <h3>Живые встречи со мной.</h3>
+        <p class="lede">Две каждую неделю, весь год.</p>
         <div class="days">
-          <div class="day"><b>Понедельник</b><i>19:00–20:00</i>Показываю свой бизнес изнутри: что собрал, что продал, что не сработало.</div>
-          <div class="day"><b>Пятница</b><i>19:00–20:00</i>Разбираю ваши задачи. Приносите вопрос, разбираем вместе.</div>
+          <div class="day"><b>Понедельник</b><div class="t">19:00–20:00</div><p>Показываю свой бизнес изнутри: что собрал, что продал, что не сработало.</p></div>
+          <div class="day"><b>Пятница</b><div class="t">19:00–20:00</div><p>Разбираю ваши задачи. Приносите вопрос, разбираем вместе.</p></div>
         </div>
-        <ul class="clean">
+        <ul class="dots">
           <li>Приходить можно сколько угодно раз.</li>
           <li>Задавать вопросы можно каждую неделю.</li>
           <li>После каждой встречи присылаю запись и конспект.</li>
         </ul>
       </div>
-      <div class="grid">
-        <div class="card">
-          <div class="num">2</div>
-          <h3>Готовые агенты, промпты и навыки</h3>
-          <p>Агент — это программа, которая сама делает одну работу: пишет сценарий, озвучивает, монтирует, публикует.</p>
-          <p class="muted" style="margin-top:6px">К каждому есть объяснение, как запустить и как пользоваться.</p>
-        </div>
-        <div class="card">
-          <div class="num">3</div>
-          <h3>Готовые способы заработка</h3>
-          <p>Что продавать, кому и за сколько.</p>
-          <p class="muted" style="margin-top:6px">К каждому приложены материалы: презентация для клиента, коммерческое предложение, расчёт, сценарий переговоров.</p>
-        </div>
-        <div class="card">
-          <div class="num">4</div>
-          <h3>Практикумы по запуску</h3>
-          <p>Это не курс.</p>
-          <p class="muted" style="margin-top:6px">Каждый практикум даёт готовую работающую часть завода: короткие видео, длинные видео, свои ИИ-агенты, автопубликация, коммерческие аккаунты, завод целиком.</p>
-        </div>
+      <div class="tile rv">
+        <p class="n">2</p>
+        <h3>Готовые агенты, промпты и навыки.</h3>
+        <p class="lede">Агент — это программа, которая сама делает одну работу: пишет сценарий, озвучивает, монтирует, публикует.</p>
+        <p class="lede">К каждому есть объяснение, как запустить и как пользоваться.</p>
+      </div>
+      <div class="tile rv">
+        <p class="n">3</p>
+        <h3>Готовые способы заработка.</h3>
+        <p class="lede"><b>Что продавать, кому и за сколько.</b></p>
+        <p class="lede">К каждому приложены материалы: презентация для клиента, коммерческое предложение, расчёт, сценарий переговоров.</p>
+      </div>
+      <div class="tile span2 rv">
+        <p class="n">4</p>
+        <h3>Практикумы по запуску.</h3>
+        <p class="lede"><b>Это не курс.</b> Каждый практикум даёт готовую работающую часть завода: короткие видео, длинные видео, свои ИИ-агенты, автопубликация, коммерческие аккаунты, завод целиком.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 6. Что в каком порядке -->
-<section class="alt" id="plan">
+<section class="gray">
   <div class="c">
-    <div class="tag">По срокам</div>
-    <h2>Что в каком порядке</h2>
-    <ol class="tl">
-      <li><b>7–10 дней</b>Собираете первую часть завода, короткие видео. Выходят первые ролики.</li>
-      <li><b>30 дней</b>Добавляете длинные видео и автоматическую публикацию.</li>
-      <li><b>90 дней</b>Продаёте уже сами технологии, агентов и заводы.</li>
-      <li><b>Год</b>У вас свой готовый бизнес.</li>
-    </ol>
-  </div>
-</section>
-
-<!-- 7. Задачи -->
-<section class="tasks">
-  <div class="c">
-    <div class="tag">Задачи</div>
-    <h2>Для каких задач собирают заводы</h2>
-    <div class="grid">
-      <div class="card main"><div class="num">1</div><div><h3>Продажа дорогих услуг</h3><p class="muted">Это основная задача.</p></div></div>
-      <div class="card"><div class="num">2</div><div><h3>Личный бренд</h3></div></div>
-      <div class="card"><div class="num">3</div><div><h3>Тематический медиабизнес</h3><p class="muted">Реклама и интеграции.</p></div></div>
-      <div class="card"><div class="num">4</div><div><h3>Товарный бизнес</h3></div></div>
-      <div class="card"><div class="num">5</div><div><h3>IT-продукты</h3><p class="muted">Приложения и сервисы.</p></div></div>
+    <div class="center">
+      <p class="eyebrow rv">По срокам</p>
+      <h2 class="rv">Что в каком порядке.</h2>
+    </div>
+    <div class="timeline">
+      <div class="rv"><b>7–10 дней</b><p>Собираете первую часть завода, короткие видео. Выходят первые ролики.</p></div>
+      <div class="rv"><b>30 дней</b><p>Добавляете длинные видео и автоматическую публикацию.</p></div>
+      <div class="rv"><b>90 дней</b><p>Продаёте уже сами технологии, агентов и заводы.</p></div>
+      <div class="rv"><b>Год</b><p>У вас свой готовый бизнес.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 8. Важное -->
-<section class="alt">
+<section>
   <div class="c">
-    <h2>Важное</h2>
-    <div class="grid g2">
-      <div class="card"><h3>Завод вы собираете сами</h3><p class="muted">Я даю готовые части, объясняю и помогаю собрать.</p></div>
-      <div class="card"><h3>Клуб идёт год и пополняется</h3><p class="muted">Новое я сначала проверяю в своём бизнесе, потом выкладываю в клуб.</p></div>
+    <div class="center">
+      <p class="eyebrow rv">Задачи</p>
+      <h2 class="rv">Для каких задач собирают заводы.</h2>
+    </div>
+    <div class="tiles t2">
+      <div class="tile span2 rv" style="background:#000; color:#f5f5f7">
+        <p class="n" style="color:#86868b">1 · Это основная задача</p>
+        <h3>Продажа дорогих услуг.</h3>
+      </div>
+      <div class="tile rv"><p class="n">2</p><h3>Личный бренд.</h3></div>
+      <div class="tile rv"><p class="n">3</p><h3>Тематический медиабизнес.</h3><p class="lede">Реклама и интеграции.</p></div>
+      <div class="tile rv"><p class="n">4</p><h3>Товарный бизнес.</h3></div>
+      <div class="tile rv"><p class="n">5</p><h3>IT-продукты.</h3><p class="lede">Приложения и сервисы.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 9. Цена -->
-<section class="dark price" id="join">
+<section class="gray">
   <div class="c">
-    <div class="tag">Цена</div>
-    <h2>Как вступить</h2>
-    <div class="grid g2">
-      <div class="card hl">
-        <div class="muted">Шаг 1 · тест на две недели</div>
+    <div class="center"><h2 class="rv">Важное.</h2></div>
+    <div class="tiles t2">
+      <div class="tile rv"><h3>Завод вы собираете сами.</h3><p class="lede">Я даю готовые части, объясняю и помогаю собрать.</p></div>
+      <div class="tile rv"><h3>Клуб идёт год и пополняется.</h3><p class="lede">Новое я сначала проверяю в своём бизнесе, потом выкладываю в клуб.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="price" id="join">
+  <div class="c center">
+    <p class="eyebrow rv">Цена</p>
+    <h2 class="rv">Как вступить.</h2>
+    <div class="tiles t2">
+      <div class="tile rv">
+        <p class="n">Тест · две недели</p>
         <div class="sum">9 900 ₽</div>
         <p>Сами увидите, есть ли здесь ценность для вас.</p>
+        <a class="pill" href="https://t.me/andeyzenin">Попробовать</a>
       </div>
-      <div class="card">
-        <div class="muted">Шаг 2 · подошло</div>
+      <div class="tile rv">
+        <p class="n">Подошло · год</p>
         <div class="sum">+40 000 ₽</div>
         <p>Доплачиваете и остаётесь на год.</p>
       </div>
     </div>
-    <div class="guar">Не подошло — возвращаю 9 900 ₽.</div>
+    <p class="guar rv">Не подошло — <span>возвращаю 9 900 ₽.</span></p>
   </div>
 </section>
 
-<!-- 10. Почему на год / почему сейчас -->
-<section>
+<section class="gray why">
   <div class="c">
-    <div class="grid g2" style="gap:40px">
-      <div>
-        <h2 style="font-size:32px">Почему на год</h2>
-        <ul class="clean" style="margin-top:16px">
+    <div class="tiles t2" style="margin-top:0">
+      <div class="tile rv">
+        <h3>Почему на год.</h3>
+        <ul class="list">
           <li>Результаты приходят со временем.</li>
           <li>Этой темой вы всё равно будете заниматься.</li>
           <li>Вам нужна среда: видеть, как делают другие, обмениваться заказами, находить партнёров.</li>
           <li>Заходить на меньший срок смысла нет.</li>
         </ul>
       </div>
-      <div>
-        <h2 style="font-size:32px">Почему сейчас</h2>
-        <div class="grid" style="margin-top:16px; gap:10px">
-          <div class="card" style="padding:16px 18px"><b>Больше моего внимания</b>, пока клуб только формируется.</div>
-          <div class="card" style="padding:16px 18px"><b>Вы влияете на программу:</b> будущие практикумы я делаю под ваши запросы.</div>
-          <div class="card" style="padding:16px 18px"><b>Дополнительное время:</b> начинаете уже в декабре, год участия от этого не сокращается.</div>
-          <div class="card" style="padding:16px 18px"><b>Безопасный вход:</b> сначала тест, потом решение.</div>
-        </div>
+      <div class="tile rv">
+        <h3>Почему сейчас.</h3>
+        <ul class="list">
+          <li><b>Больше моего внимания</b>, пока клуб только формируется.</li>
+          <li><b>Вы влияете на программу:</b> будущие практикумы я делаю под ваши запросы.</li>
+          <li><b>Дополнительное время:</b> начинаете уже в декабре, год участия от этого не сокращается.</li>
+          <li><b>Безопасный вход:</b> сначала тест, потом решение.</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 11. Финал -->
-<section class="dark final">
-  <div class="c">
-    <h2>Начать можно с теста. Не подойдёт — верну деньги.</h2>
-    <a class="btn" href="https://t.me/andeyzenin">Написать мне в Telegram</a>
+<section>
+  <div class="c center">
+    <h2 class="rv">Начать можно с теста.<br>Не подойдёт — верну деньги.</h2>
+    <div class="ctas rv"><a class="pill" href="https://t.me/andeyzenin">Написать мне в Telegram</a></div>
   </div>
 </section>
 
-<footer>Андрей Зенин</footer>
-
-<div class="bar" id="bar"><a class="btn" href="https://t.me/andeyzenin">Попробовать за 9 900 ₽</a></div>
+<footer>Андрей Зенин · Клуб контент-заводов</footer>
 
 <script>
 (function(){
@@ -377,10 +367,10 @@ footer{padding:28px 0 100px; text-align:center; color:var(--muted); font-size:14
   v.querySelector('button').onclick=function(){
     v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
   };
-  var bar=document.getElementById('bar'), hero=document.querySelector('.hero');
-  if('IntersectionObserver' in window){
-    new IntersectionObserver(function(e){bar.classList.toggle('on',!e[0].isIntersecting)}).observe(hero);
-  } else bar.classList.add('on');
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
 })();
 </script>
 </body>
