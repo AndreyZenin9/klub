@@ -101,11 +101,46 @@ footer{color:var(--muted); font-size:14px; text-align:center; padding:18px 0 8px
   h1{font-size:42px}
   .meet,.tiers{grid-template-columns:1fr 1fr}
 }
+
+/* компьютер: оглавление слева, текст по центру */
+aside.side{display:none}
+@media (min-width:980px){
+  body{padding-bottom:40px; font-size:19px}
+  .wrap{max-width:1080px; display:grid; grid-template-columns:240px minmax(0,700px); gap:56px; justify-content:center; padding:0 32px}
+  aside.side{display:block; position:sticky; top:32px; align-self:start; padding-top:44px}
+  aside.side .brand{font-weight:700; font-size:17px; margin:0 0 16px}
+  aside.side a.l{display:block; text-decoration:none; color:var(--muted); font-size:16px; padding:7px 0 7px 14px; border-left:2px solid var(--line)}
+  aside.side a.l:hover,aside.side a.l.on{color:var(--ink); border-left-color:var(--accent)}
+  aside.side .pr{margin:22px 0 12px; font-size:15px; color:var(--muted); line-height:1.4}
+  aside.side .pr b{display:block; color:var(--ink); font-size:22px}
+  aside.side .btn{display:block; text-align:center; font-size:16px; padding:13px 16px}
+  nav.toc,.bar{display:none}
+  header{padding-top:44px}
+  h1{font-size:48px}
+  section{padding:26px 28px}
+}
 </style>
 </head>
 <body>
 
 <div class="wrap">
+
+<aside class="side">
+  <p class="brand">Клуб контент-заводов</p>
+  <a class="l" href="#money">Как зарабатывают</a>
+  <a class="l" href="#fast">Как быстро начнёте</a>
+  <a class="l" href="#inside">Что входит</a>
+  <a class="l" href="#join">Как вступить</a>
+  <a class="l" href="#plan">Что в каком порядке</a>
+  <a class="l" href="#tasks">Для каких задач</a>
+  <a class="l" href="#important">Важное</a>
+  <a class="l" href="#why">Почему на год</a>
+  <a class="l" href="#now">Почему сейчас</a>
+  <p class="pr"><b>9 900 ₽</b>тест на две недели, не подойдёт — верну деньги</p>
+  <a class="btn" href="https://t.me/andeyzenin">Написать в Telegram</a>
+</aside>
+
+<main>
 
 <header>
   <p class="kicker">Андрей Зенин · клуб на год</p>
@@ -258,6 +293,7 @@ footer{color:var(--muted); font-size:14px; text-align:center; padding:18px 0 8px
 </div>
 
 <footer>Андрей Зенин</footer>
+</main>
 
 </div>
 
@@ -278,6 +314,14 @@ footer{color:var(--muted); font-size:14px; text-align:center; padding:18px 0 8px
     box.replaceChild(f,b);
   };
   box.appendChild(b); box.hidden=false;
+})();
+(function(){
+  var links=[].slice.call(document.querySelectorAll('aside.side a.l'));
+  if(!('IntersectionObserver' in window)) return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}
+  })},{rootMargin:'-30% 0px -60% 0px'});
+  document.querySelectorAll('section[id]').forEach(function(x){io.observe(x)});
 })();
 </script>
 </body>
